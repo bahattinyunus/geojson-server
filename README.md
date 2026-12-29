@@ -1,8 +1,5 @@
 # 🌍 GeojsonServer: A-'dan Z-'ye Mekânsal Veri Sunucusu Rehberi
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2.3.3-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![PostGIS](https://img.shields.io/badge/PostGIS-Spatial-0064a5?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgis.net/)
 [![Java](https://img.shields.io/badge/Java-11-ED8B00?style=for-the-badge&logo=java&logoColor=white)](https://www.oracle.com/java/)
